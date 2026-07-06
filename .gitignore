@@ -1,0 +1,29 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven
+course-backend/target/
+course-backend/logs/
+
+# Node
+course-frontend/node_modules/
+course-frontend/dist/
+course-frontend/.vite/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
